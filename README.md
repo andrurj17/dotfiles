@@ -34,6 +34,7 @@ That file is for settings that belong to one Mac, so it stays out of this repo.
 | File | Adds |
 |---|---|
 | `claude.lua` | Claude Code connection, reviews with comments, and watching Claude work |
+| `java.lua` | Runs the Java tool on Java 25, while each project keeps its own version |
 | `looks.lua` | Error bubbles, a scrollbar with change marks, images and diagrams |
 | `tabs.lua` | Space 1 to 9 to jump between file tabs |
 | `theme.lua` | Catppuccin Mocha, see-through |

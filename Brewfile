@@ -12,6 +12,9 @@ brew "git-delta"
 brew "yazi"
 brew "atuin"
 brew "neovim"
+brew "node" # Neovim installs its JSON, YAML and Markdown tools with it
+brew "mermaid-cli" # diagrams in Neovim
+brew "gh" # GitHub pull requests in Neovim
 brew "bash" # SDKMAN needs a newer Bash than the one in macOS
 
 cask "ghostty"

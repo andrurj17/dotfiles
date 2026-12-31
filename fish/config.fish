@@ -68,6 +68,9 @@ if status is-interactive
         __source_cached atuin init fish
     end
 
+    # Neovim opens when another tool needs an editor: git, lazygit (e) and Claude Code (Ctrl+G)
+    type -q nvim; and set -gx EDITOR nvim; and set -gx VISUAL nvim
+
     # Readable git diffs. n and N jump between files.
     type -q delta; and set -gx GIT_PAGER "delta --navigate --line-numbers"
 

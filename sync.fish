@@ -10,7 +10,13 @@ set -l files \
     fish/conf.d/{abbr,abbr-gh,config_sdk,rustup,fish_frozen_key_bindings,fish_frozen_theme}.fish \
     ghostty/config \
     cmux-next/cmux-next.json cmux-next/keybindings.json \
-    alacritty/alacritty.toml
+    alacritty/alacritty.toml \
+    nvim/{init.lua,lazyvim.json,lazy-lock.json,stylua.toml,.gitignore}
+
+# Every Lua file in the Neovim setup, so new plugin files are picked up too
+for f in $config/nvim/lua/**.lua
+    set -a files (string replace -- $config/ "" $f)
+end
 
 for f in $files
     if test -f $config/$f

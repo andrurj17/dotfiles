@@ -1,0 +1,24 @@
+# Backups and logs
+*.backup*
+startup.txt
+.DS_Store
+
+# Saved by fish and different on every machine
+fish/fish_variables
+
+# Settings for one Mac only
+fish/conf.d/local.fish
+
+# Installed by Fisher from fish/fish_plugins
+fish/completions/
+fish/conf.d/nvm.fish
+fish/conf.d/omf.fish
+fish/conf.d/sdk.fish
+fish/conf.d/tmux*
+fish/functions/__bass.py
+fish/functions/__sdkman-noexport-init.sh
+fish/functions/_nvm_*
+fish/functions/bass.fish
+fish/functions/fisher.fish
+fish/functions/nvm.fish
+fish/functions/sdk.fish

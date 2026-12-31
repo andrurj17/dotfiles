@@ -1,0 +1,11 @@
+[
+  // Open terminals, not the chat page. The chat page is still in the palette: Cmd+Shift+P, "New Tab Page".
+  { "key": "cmd+n", "command": "-newTab" },
+  { "key": "cmd+n", "command": "new.terminal.workspace" },
+  { "key": "cmd+t", "command": "newSurface" },
+  { "key": "cmd+shift+n", "command": "-newWindow" },
+  { "key": "cmd+shift+n", "command": "new.terminal.window" },
+
+  // Same as in Ghostty: make panes equal
+  { "key": "cmd+ctrl+=", "command": "equalizeSplits" }
+]

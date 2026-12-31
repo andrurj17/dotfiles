@@ -1,5 +1,5 @@
 [general]
-import = ["/Users/Andres.Justo/Documents/public_gits/dracula_alacritty/dracula.toml"]
+import = ["/Users/andres.justo/Documents/public_gits/dracula_alacritty/dracula.toml"]
 live_config_reload = true
 
 [font]
@@ -30,7 +30,7 @@ save_to_clipboard = true
 [terminal.shell]
 # Fish config
 args = ["--login"]
-program = "/usr/local/bin/fish"
+program = "/opt/homebrew/bin/fish"
 # Tmux config (Tmux opnes really slow)
 # args = ["new-session", "-a", "-s", "general"]
 # program = "/usr/local/bin/tmux"

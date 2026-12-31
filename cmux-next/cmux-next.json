@@ -1,0 +1,32 @@
+{
+  "tabs": {
+    "newTabTemplate": "terminal"
+  },
+  "appearance": {
+    "chromeStyle": "connected-tab-sheet"
+  },
+  "app": {
+    "warnBeforeClosingTab": false,
+    "quitBehavior": "end-everything"
+  },
+  "sessions": {
+    "keepAwake": "always",
+    "keepAwakeWhenLocked": true
+  },
+  "computerUse": {
+    "mode": "off"
+  },
+  "agents": {
+    "defaultPermissionMode": "standard"
+  },
+  "terminal": {
+    "linkOpener": {
+      "default": "system"
+    }
+  },
+  "browser": {
+    "openTerminalLinksInCmuxBrowser": false
+  }
+
+
+}

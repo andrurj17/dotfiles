@@ -1,0 +1,45 @@
+# Ghostty config. Lives at ~/.config/ghostty/config
+# Reload after editing: Cmd+Shift+,
+
+# --- Look ---------------------------------------------------
+theme = Catppuccin Mocha
+font-size = 14
+background-opacity = 0.96
+background-blur = 20
+window-padding-x = 12
+window-padding-y = 8
+window-padding-balance = true
+macos-titlebar-style = tabs
+unfocused-split-opacity = 0.8
+
+# --- Behaviour ----------------------------------------------
+# Reopen windows, tabs and splits after quitting
+window-save-state = always
+
+# Left Option = Alt (Claude Code and fish shortcuts)
+# Right Option still types accents and symbols
+macos-option-as-alt = left
+
+# Safer SSH: use a terminal type that remote servers know
+shell-integration-features = ssh-env
+
+# Notify when a command over 20s ends and Ghostty isn't focused
+notify-on-command-finish = unfocused
+notify-on-command-finish-action = no-bell,notify
+notify-on-command-finish-after = 20s
+
+# --- Splits -------------------------------------------------
+keybind = cmd+d=new_split:right
+keybind = cmd+shift+d=new_split:down
+keybind = cmd+ctrl+h=goto_split:left
+keybind = cmd+ctrl+j=goto_split:down
+keybind = cmd+ctrl+k=goto_split:up
+keybind = cmd+ctrl+l=goto_split:right
+keybind = cmd+shift+enter=toggle_split_zoom
+keybind = cmd+ctrl+equal=equalize_splits
+
+# --- Drop-down terminal from any app ------------------------
+# macOS will ask for Accessibility permission
+keybind = global:cmd+ctrl+t=toggle_quick_terminal
+quick-terminal-position = top
+quick-terminal-size = 45%

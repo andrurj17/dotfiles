@@ -1,0 +1,10 @@
+# lazygit settings. Loaded through LG_CONFIG_FILE in config.fish.
+git:
+  diffRenderers:
+    # Delta colours, side by side when the pane is wide enough
+    - name: delta
+      command: delta --{{colorScheme}} --paging=never --line-numbers {{if gt .width 160}}--side-by-side{{end}}
+    # Press | to switch to lazygit's own view
+    - name: built-in
+      type: builtin
+      lineNumbers: true

@@ -1,0 +1,24 @@
+#!/usr/bin/env fish
+# Copy this Mac's current settings into the repo. Then review with "git diff" and commit.
+
+set -l repo (path dirname (path resolve (status filename)))
+set -l config ~/.config
+
+set -l files \
+    fish/config.fish fish/fish_plugins fish/lazygit.yml fish/starship.toml \
+    fish/functions/{dev,lgr,y,__source_cached,__repo_languages,fish_ssh_agent}.fish \
+    fish/conf.d/{abbr,abbr-gh,config_sdk,rustup,fish_frozen_key_bindings,fish_frozen_theme}.fish \
+    ghostty/config \
+    cmux-next/cmux-next.json cmux-next/keybindings.json \
+    alacritty/alacritty.toml
+
+for f in $files
+    if test -f $config/$f
+        command mkdir -p (path dirname $repo/$f)
+        command cp $config/$f $repo/$f
+    else
+        echo "skipped, not on this Mac: $f"
+    end
+end
+
+git -C $repo status --short
